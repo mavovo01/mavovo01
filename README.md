@@ -1,6 +1,6 @@
 ## **Hi, I'm Nelisa Felicity Mkhize** 👋
 
-## **Data Analytics Graduate | BSc Biological Sciences | Machine Learning & Data Sciences**
+### **Data Analytics Graduate | BSc Biological Sciences | Machine Learning & Data Sciences**
 
 I'm a Data Analytics graduate with an academic background in Biological Sciences and an interest in applying data analytics, statistical methods and machine learning to real-world problems. I hold a Postgraduate Diploma in Data Analytics from Emeris (2026) and a BSc in Biological Sciences from the University of the Witwatersrand (2024).
 
@@ -8,7 +8,7 @@ My interdisciplinary background combines Medical Cell Biology with Animal, Plant
 
 I'm interested in transforming complex datasets into meaningful insights and developing data-driven solutions to practical problems.
 
-## **🔬 About Me**
+### **🔬 About Me**
 
 - 🎓 Postgraduate Diploma in Data Analytics graduate
 - 🧬 BSc Biological Sciences graduate
@@ -17,9 +17,9 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 - 🤖 Exploring machine learning and explainable AI
 - 🔍 Building a portfolio of data analytics and data science projects
 
-## **💻 Technical Skills**
+### **💻 Technical Skills**
 
-### **Programming & Data Analysis**
+#### **Programming & Data Analysis**
 
 - Python
 - SQL (developing proficiency)
@@ -28,7 +28,7 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 - R
 - Excel
 
-### **Machine Learning**
+#### **Machine Learning**
 
 - scikit-learn
 - Logistic Regression
@@ -38,12 +38,12 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 - Model Evaluation
 - SHAP (Explainable Machine learning)
 
-### **Data Visualization**
+#### **Data Visualization**
 
 - Matplotlib
 - Seaborn
 
-### **Data Science & Research**
+#### **Data Science & Research**
 
 - Exploratory Data Analysis (EDA)
 - Statistical Analysis
@@ -53,33 +53,33 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 - Natural Language Processing (NLP)
 - Data Interpretation
 
-## 📊 Featured Projects
+### 📊 Featured Projects
 
-### 🔬 Financial Distress Prediction Using XGBoost and SHAP
+#### 🔬 Financial Distress Prediction Using XGBoost and SHAP
 
 An explainable machine learning project investigating the prediction of corporate financial distress using financial indicators. The project applies Extreme Gradient Boosting (XGBoost) and SHAP to evaluate predictive performance and interpret the factors contributing to model predictions.
 
 **Tools:** Python · pandas · scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn
 
-### 🧬 Breast Cancer Classification
+#### 🧬 Breast Cancer Classification
 
 A supervised machine learning classification project applying Logistic Regression to predict breast cancer diagnoses using clinical features. The project explores data preprocessing, classification and model evaluation.
 
 **Tools:** Python · pandas · scikit-learn · Logistic Regression
 
-### 💬 Twitter Entity Sentiment Analysis
+#### 💬 Twitter Entity Sentiment Analysis
 
 A natural language processing project exploring sentiment and linguistic patterns in Twitter data. Techniques include text preprocessing, TF-IDF, VADER sentiment analysis and Latent Dirichlet Allocation (LDA).
 
 **Tools:** Python · NLP · TF-IDF · VADER · LDA
 
-### 📝 Blog Authorship Identification
+#### 📝 Blog Authorship Identification
 
 A text classification project investigating whether machine learning techniques can distinguish between authors based on linguistic patterns and writing characteristics.
 
 **Tools:** Python · PySpark · NLP · LSTM
 
-## 🎓 Education
+### 🎓 Education
 
 **Postgraduate Diploma in Data Analytics**  
 Emeris | 2026
@@ -88,7 +88,7 @@ Emeris | 2026
 University of the Witwatersrand | 2024  
 Majors: Medical Cell Biology and Animal, Plant and Environmental Sciences
 
-## 🌱 Currently Developing
+### 🌱 Currently Developing
 
 - Advanced Python for data analytics
 - SQL and database querying
@@ -97,7 +97,7 @@ Majors: Medical Cell Biology and Animal, Plant and Environmental Sciences
 - Explainable AI
 - Big data technologies
 
-**📫 Connect With Me**
+### **📫 Connect With Me**
 
 LinkedIn - www.linkedin.com/in/nelisa-mkhize-26a537285
 
