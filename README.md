@@ -1,4 +1,4 @@
-**Hi, I'm Nelisa** 👋
+## **Hi, I'm Nelisa Felicity Mkhize** 👋
 
 ## **Data Analytics Graduate | BSc Biological Sciences | Machine Learning & Data Sciences**
 
