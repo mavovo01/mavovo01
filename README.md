@@ -2,15 +2,13 @@
 
 **Data Analytics Graduate | BSc Biological Sciences | Machine Learning & Data Sciences**
 
-I'm a Data Analytics graduate with an academic background in Biological Sciences and an interest in applying data analytics, statistical methods and machine learning to real-world problems.
-
-I hold a Postgraduate Diploma in Data Analytics from Emeris (2026) and a BSc in Biological Sciences from the University of the Witwatersrand (2024).
+I'm a Data Analytics graduate with an academic background in Biological Sciences and an interest in applying data analytics, statistical methods and machine learning to real-world problems. I hold a Postgraduate Diploma in Data Analytics from Emeris (2026) and a BSc in Biological Sciences from the University of the Witwatersrand (2024).
 
 My interdisciplinary background combines Medical Cell Biology with Animal, Plant and Environmental Sciences. Through my postgraduate studies, I've developed practical experience in Python programming, statistical analysis, predictive modelling, machine learning and data visualisation.
 
 I'm interested in transforming complex datasets into meaningful insights and developing data-driven solutions to practical problems.
 
-**🔬 About Me**
+## **🔬 About Me**
 
 - 🎓 Postgraduate Diploma in Data Analytics graduate
 - 🧬 BSc Biological Sciences graduate
@@ -19,9 +17,9 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 - 🤖 Exploring machine learning and explainable AI
 - 🔍 Building a portfolio of data analytics and data science projects
 
-##**💻 Technical Skills**
+## **💻 Technical Skills**
 
-###**Programming & Data Analysis**
+### **Programming & Data Analysis**
 
 - Python
 
@@ -35,7 +33,7 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 
 - Excel
 
-###**Machine Learning**
+### **Machine Learning**
 
 - scikit-learn
 
@@ -51,13 +49,13 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 
 - SHAP (Explainable Machine learning)
 
-###**Data Visualization**
+### **Data Visualization**
 
 - Matplotlib
 
 - Seaborn
 
-###**Data Science & Research**
+### **Data Science & Research**
 
 - Exploratory Data Analysis (EDA)
 
