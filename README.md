@@ -1,30 +1,31 @@
 **Hi, I'm Nelisa** 👋
 
-**Biological Sciences Graduate | PGDip Data Analytics**
+**Data Analytics Graduate | BSc Biological Sciences | Machine Learning & Data Sciences**
 
-I'm a Biological Sciences graduate currently completing a Postgraduate Diploma in Data Analytics, with an interest in using data analysis and machine learning to investigate real-world problems and communicate meaningful insights from data.
+I'm a Data Analytics graduate with an academic background in Biological Sciences and an interest in applying data analytics, statistical methods and machine learning to real-world problems.
 
-My academic background combines Medical Cell Biology with Animal, Plant and Environmental Sciences, while my postgraduate studies have allowed me to develop practical skills in Python, statistical analysis, machine learning and data science.
+I hold a Postgraduate Diploma in Data Analytics from Emeris (2026) and a BSc in Biological Sciences from the University of the Witwatersrand (2024).
+
+My interdisciplinary background combines Medical Cell Biology with Animal, Plant and Environmental Sciences. Through my postgraduate studies, I've developed practical experience in Python programming, statistical analysis, predictive modelling, machine learning and data visualisation.
+
+I'm interested in transforming complex datasets into meaningful insights and developing data-driven solutions to practical problems.
 
 **🔬 About Me**
 
-- 🎓 BSc Biological Sciences graduate
-
-- 📊 Currently completing a PGDip in Data Analytics
-
-- 🐍 Working primarily with Python for data analysis and machine learning
-
-- 📈 Interested in data-driven problem solving and predictive modelling
-
-- 🧬 Background in biological and environmental sciences
-
-- 🔍 Currently developing my portfolio through academic and independent data projects
+- 🎓 Postgraduate Diploma in Data Analytics graduate
+- 🧬 BSc Biological Sciences graduate
+- 🐍 Primarily working with Python for data analysis and machine learning
+- 📊 Interested in exploratory data analysis, statistical modelling and predictive analytics
+- 🤖 Exploring machine learning and explainable AI
+- 🔍 Building a portfolio of data analytics and data science projects
 
 **💻 Technical Skills**
 
 **Programming & Data Analysis**
 
 - Python
+
+- SQL (developing proficiency)
 
 - pandas
 
@@ -48,13 +49,15 @@ My academic background combines Medical Cell Biology with Animal, Plant and Envi
 
 - Model Evaluation
 
+- SHAP (Explainable Machine learning)
+
 **Data Visualization**
 
 - Matplotlib
 
 - Seaborn
 
-**Data & Research**
+**Data Science & Research**
 
 - Exploratory Data Analysis (EDA)
 
@@ -66,63 +69,52 @@ My academic background combines Medical Cell Biology with Animal, Plant and Envi
 
 - Predictive Modelling
 
-- Research & Data Interpretation
+- Natural Language Processing (NLP)
 
-**📊 Featured Projects**
+- Data Interpretation
 
-Projects will be added here as I develop my portfolio.
+## 📊 Featured Projects
 
-**🔬 Financial Distress Prediction**
+### 🔬 Financial Distress Prediction Using XGBoost and SHAP
 
-**Predicting Financial Distress Using XGBoost and SHAP**
+An explainable machine learning project investigating the prediction of corporate financial distress using financial indicators. The project applies Extreme Gradient Boosting (XGBoost) and SHAP to evaluate predictive performance and interpret the factors contributing to model predictions.
 
-An explainable machine learning project investigating the prediction of corporate financial distress using financial indicators.
+**Tools:** Python · pandas · scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn
 
-**Tools**: Python · pandas · scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn
+### 🧬 Breast Cancer Classification
 
-**🧬 Breast Cancer Classification**
+A supervised machine learning classification project applying Logistic Regression to predict breast cancer diagnoses using clinical features. The project explores data preprocessing, classification and model evaluation.
 
-A machine learning classification project applying Logistic Regression to predict breast cancer diagnosis from clinical features.
+**Tools:** Python · pandas · scikit-learn · Logistic Regression
 
-**Tools**: Python · pandas · scikit-learn · Logistic Regression
+### 💬 Twitter Entity Sentiment Analysis
 
-**💬 Twitter Entity Sentiment Analysis**
+A natural language processing project exploring sentiment and linguistic patterns in Twitter data. Techniques include text preprocessing, TF-IDF, VADER sentiment analysis and Latent Dirichlet Allocation (LDA).
 
-A natural language processing project exploring sentiment and linguistic patterns within Twitter data using techniques including TF-IDF and VADER.
+**Tools:** Python · NLP · TF-IDF · VADER · LDA
 
-**Tools**: Python · NLP · TF-IDF · VADER · LDA
+### 📝 Blog Authorship Identification
 
-**📝 Blog Authorship Identification**
+A text classification project investigating whether machine learning techniques can distinguish between authors based on linguistic patterns and writing characteristics.
 
-A text classification project investigating whether machine learning can distinguish between authors based on linguistic characteristics.
+**Tools:** Python · PySpark · NLP · LSTM
 
-**Tools**: Python · PySpark · NLP · LSTM
+## 🎓 Education
 
-**🎓 Education**
+**Postgraduate Diploma in Data Analytics**  
+Emeris | 2026
 
-**Postgraduate Diploma in Data Analytics**
-Emeris
-2026
+**Bachelor of Science in Biological Sciences**  
+University of the Witwatersrand | 2024  
+Majors: Medical Cell Biology and Animal, Plant and Environmental Sciences
 
-**Bachelor of Science in Biological Sciences**
-University of the Witwatersrand
-2024
-
-
-**🌱 Currently Learning**
+## 🌱 Currently Developing
 
 - Advanced Python for data analytics
-
-- Machine learning
-
+- SQL and database querying
+- Power BI and business intelligence
+- Machine learning and predictive modelling
 - Explainable AI
-
-- Data visualisation
-
-- SQL
-
-- Power BI
-
 - Big data technologies
 
 **📫 Connect With Me**
