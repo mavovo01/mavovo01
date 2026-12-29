@@ -19,9 +19,9 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 - 🤖 Exploring machine learning and explainable AI
 - 🔍 Building a portfolio of data analytics and data science projects
 
-**💻 Technical Skills**
+##**💻 Technical Skills**
 
-**Programming & Data Analysis**
+###**Programming & Data Analysis**
 
 - Python
 
@@ -35,7 +35,7 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 
 - Excel
 
-**Machine Learning**
+###**Machine Learning**
 
 - scikit-learn
 
@@ -51,13 +51,13 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 
 - SHAP (Explainable Machine learning)
 
-**Data Visualization**
+###**Data Visualization**
 
 - Matplotlib
 
 - Seaborn
 
-**Data Science & Research**
+###**Data Science & Research**
 
 - Exploratory Data Analysis (EDA)
 
