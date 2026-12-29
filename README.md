@@ -1,6 +1,6 @@
 **Hi, I'm Nelisa** 👋
 
-**Data Analytics Graduate | BSc Biological Sciences | Machine Learning & Data Sciences**
+## **Data Analytics Graduate | BSc Biological Sciences | Machine Learning & Data Sciences**
 
 I'm a Data Analytics graduate with an academic background in Biological Sciences and an interest in applying data analytics, statistical methods and machine learning to real-world problems. I hold a Postgraduate Diploma in Data Analytics from Emeris (2026) and a BSc in Biological Sciences from the University of the Witwatersrand (2024).
 
@@ -22,53 +22,35 @@ I'm interested in transforming complex datasets into meaningful insights and dev
 ### **Programming & Data Analysis**
 
 - Python
-
 - SQL (developing proficiency)
-
 - pandas
-
 - NumPy
-
 - R
-
 - Excel
 
 ### **Machine Learning**
 
 - scikit-learn
-
 - Logistic Regression
-
 - Random Forest
-
 - XGBoost
-
 - Classification & Regression
-
 - Model Evaluation
-
 - SHAP (Explainable Machine learning)
 
 ### **Data Visualization**
 
 - Matplotlib
-
 - Seaborn
 
 ### **Data Science & Research**
 
 - Exploratory Data Analysis (EDA)
-
 - Statistical Analysis
-
 - Data Cleaning & Preprocessing
-
 - Feature Analysis
-
 - Predictive Modelling
-
 - Natural Language Processing (NLP)
-
 - Data Interpretation
 
 ## 📊 Featured Projects
